@@ -1,0 +1,9 @@
+{
+  "name": "chat-divider",
+  "version": "0.2.1",
+  "description": "Full-width turn dividers with timestamp, drawn natively in the transcript",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "ayii"
+  }
+}

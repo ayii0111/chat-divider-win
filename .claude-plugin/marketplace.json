@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "chat-divider-win",
+  "description": "Windows 版 chat-divider",
+  "owner": {
+    "name": "ayii"
+  },
+  "plugins": [
+    {
+      "name": "chat-divider",
+      "description": "Full-width turn dividers with timestamp, drawn natively in the transcript",
+      "author": {
+        "name": "ayii"
+      },
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
